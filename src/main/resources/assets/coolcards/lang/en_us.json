@@ -305,5 +305,155 @@
 
   "item.coolcards.bone_fish": "",
   "tooltip.coolcards.bone_fish.cost": "",
-  "tooltip.coolcards.bone_fish.hint": ""
+  "tooltip.coolcards.bone_fish.hint": "",
+
+  "item.coolcards.mazmous": "",
+  "tooltip.coolcards.mazmous.cost": "",
+  "tooltip.coolcards.mazmous.stats": "",
+  "tooltip.coolcards.mazmous.hint": "",
+
+  "item.coolcards.tusked_brute": "",
+  "tooltip.coolcards.tusked_brute.cost": "",
+  "tooltip.coolcards.tusked_brute.stats": "",
+  "tooltip.coolcards.tusked_brute.hint": "",
+
+  "item.coolcards.iron_golem": "",
+  "tooltip.coolcards.iron_golem.cost": "",
+  "tooltip.coolcards.iron_golem.stats": "",
+  "tooltip.coolcards.iron_golem.hint": "",
+
+  "item.coolcards.jebediah": "",
+  "tooltip.coolcards.jebediah.cost": "",
+  "tooltip.coolcards.jebediah.stats": "",
+  "tooltip.coolcards.jebediah.hint": "",
+
+  "item.coolcards.creeper": "",
+  "tooltip.coolcards.creeper.cost": "",
+  "tooltip.coolcards.creeper.stats": "",
+  "tooltip.coolcards.creeper.hint": "",
+
+  "item.coolcards.mojack_horseboy": "",
+  "tooltip.coolcards.mojack_horseboy.cost": "",
+  "tooltip.coolcards.mojack_horseboy.stats": "",
+  "tooltip.coolcards.mojack_horseboy.hint": "",
+
+  "item.coolcards.baarney": "",
+  "tooltip.coolcards.baarney.cost": "",
+  "tooltip.coolcards.baarney.stats": "",
+  "tooltip.coolcards.baarney.hint": "",
+
+  "item.coolcards.rainbow_derp": "",
+  "tooltip.coolcards.rainbow_derp.cost": "",
+  "tooltip.coolcards.rainbow_derp.stats": "",
+  "tooltip.coolcards.rainbow_derp.hint": "",
+
+  "item.coolcards.man": "",
+  "tooltip.coolcards.man.cost": "",
+  "tooltip.coolcards.man.stats": "",
+  "tooltip.coolcards.man.hint": "",
+
+  "item.coolcards.little_buddy": "",
+  "tooltip.coolcards.little_buddy.cost": "",
+  "tooltip.coolcards.little_buddy.stats": "",
+  "tooltip.coolcards.little_buddy.hint": "",
+
+  "item.coolcards.multi_repeater": "",
+  "tooltip.coolcards.multi_repeater.cost": "",
+  "tooltip.coolcards.multi_repeater.hint": "",
+
+  "item.coolcards.bedrock_barrier": "",
+  "tooltip.coolcards.bedrock_barrier.cost": "",
+  "tooltip.coolcards.bedrock_barrier.hint": "",
+
+  "item.coolcards.bad_dream": "",
+  "tooltip.coolcards.bad_dream.cost": "",
+  "tooltip.coolcards.bad_dream.hint": "",
+
+  "item.coolcards.snoozeville": "",
+  "tooltip.coolcards.snoozeville.cost": "",
+  "tooltip.coolcards.snoozeville.hint": "",
+
+  "item.coolcards.conveyor_shuffle": "",
+  "tooltip.coolcards.conveyor_shuffle.cost": "",
+  "tooltip.coolcards.conveyor_shuffle.hint": "",
+
+  "item.coolcards.slashing_scythe": "",
+  "tooltip.coolcards.slashing_scythe.cost": "",
+  "tooltip.coolcards.slashing_scythe.hint": "",
+
+  "item.coolcards.classic_bomb": "",
+  "tooltip.coolcards.classic_bomb.cost": "",
+  "tooltip.coolcards.classic_bomb.hint": "",
+
+  "item.coolcards.potion_spout": "",
+  "tooltip.coolcards.potion_spout.cost": "",
+  "tooltip.coolcards.potion_spout.hint": "",
+
+  "item.coolcards.jellyfish_swarm": "",
+  "tooltip.coolcards.jellyfish_swarm.cost": "",
+  "tooltip.coolcards.jellyfish_swarm.hint": "",
+
+  "item.coolcards.sussy_shroom": "",
+  "tooltip.coolcards.sussy_shroom.cost": "",
+  "tooltip.coolcards.sussy_shroom.hint": "",
+
+  "item.coolcards.cone_of_kings": "",
+  "tooltip.coolcards.cone_of_kings.cost": "",
+  "tooltip.coolcards.cone_of_kings.hint": "",
+
+  "item.coolcards.builders_tea": "",
+  "tooltip.coolcards.builders_tea.cost": "",
+  "tooltip.coolcards.builders_tea.hint": "",
+
+  "item.coolcards.the_substance": "",
+  "tooltip.coolcards.the_substance.cost": "",
+  "tooltip.coolcards.the_substance.hint": "",
+
+  "item.coolcards.wormy": "",
+  "tooltip.coolcards.wormy.cost": "",
+  "tooltip.coolcards.wormy.hint": "",
+
+  "item.coolcards.hopeful_beacon": "",
+  "tooltip.coolcards.hopeful_beacon.cost": "",
+  "tooltip.coolcards.hopeful_beacon.hint": "",
+
+  "item.coolcards.brewing_stand": "",
+  "tooltip.coolcards.brewing_stand.cost": "",
+  "tooltip.coolcards.brewing_stand.hint": "",
+
+  "item.coolcards.literally_grass": "",
+  "tooltip.coolcards.literally_grass.cost": "",
+  "tooltip.coolcards.literally_grass.hint": "",
+
+  "item.coolcards.friendly_gem": "",
+  "tooltip.coolcards.friendly_gem.cost": "",
+  "tooltip.coolcards.friendly_gem.hint": "",
+
+  "item.coolcards.redstone_cluster": "",
+  "tooltip.coolcards.redstone_cluster.cost": "",
+  "tooltip.coolcards.redstone_cluster.hint": "",
+
+  "item.coolcards.workbench": "",
+  "tooltip.coolcards.workbench.cost": "",
+  "tooltip.coolcards.workbench.hint": "",
+
+  "item.coolcards.cosy_bed": "",
+  "tooltip.coolcards.cosy_bed.cost": "",
+  "tooltip.coolcards.cosy_bed.hint": "",
+
+  "item.coolcards.god_rod": "",
+  "tooltip.coolcards.god_rod.cost": "",
+  "tooltip.coolcards.god_rod.hint": "",
+
+  "item.coolcards.enderite_ingot": "",
+  "tooltip.coolcards.enderite_ingot.cost": "",
+  "tooltip.coolcards.enderite_ingot.hint": "",
+
+  "item.coolcards.opaline_shell": "",
+  "tooltip.coolcards.opaline_shell.cost": "",
+  "tooltip.coolcards.opaline_shell.hint": "",
+
+  "item.coolcards.nether_furnace": "",
+  "tooltip.coolcards.nether_furnace.cost": "",
+  "tooltip.coolcards.nether_furnace.hint": ""
 }
