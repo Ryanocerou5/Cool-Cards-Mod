@@ -1,0 +1,159 @@
+{
+  "tooltip.coolcards.creature": "Creature Card",
+  "tooltip.coolcards.event": "Event Card",
+  "tooltip.coolcards.food": "Food Card",
+  "tooltip.coolcards.item": "Item Card",
+  "tooltip.coolcards.hover": "Shift for more info",
+
+  "itemGroup.card": "Cool Cards",
+
+  "item.coolcards.steve": "Steve",
+  "tooltip.coolcards.steve.cost": "T1 | 2 Shards",
+  "tooltip.coolcards.steve.stats": "⚔1 | 5♥",
+  "tooltip.coolcards.steve.hint": "Increase Steve's attack by +2",
+
+  "item.coolcards.zombie": "Zombie",
+  "tooltip.coolcards.zombie.cost": "T2 | 2 Shards",
+  "tooltip.coolcards.zombie.stats": "⚔2 | 3♥",
+  "tooltip.coolcards.zombie.hint": "Deal 2 damage to opposing creature",
+
+  "item.coolcards.enderman": "Enderman",
+  "tooltip.coolcards.enderman.cost": "T3 | 3 Shards",
+  "tooltip.coolcards.enderman.stats": "⚔3 | 1♥",
+  "tooltip.coolcards.enderman.hint": "Teleport to a vacant lane",
+
+  "item.coolcards.slime": "Slime",
+  "tooltip.coolcards.slime.cost": "T2 | 2 Shards",
+  "tooltip.coolcards.slime.stats": "⚔1 | 6♥",
+  "tooltip.coolcards.slime.hint": "Absorb 2 damage taken next round",
+
+  "item.coolcards.bald_man": "Bald Man",
+  "tooltip.coolcards.bald_man.cost": "T2 | 3 Shards",
+  "tooltip.coolcards.bald_man.stats": "⚔2 | 4♥",
+  "tooltip.coolcards.bald_man.hint": "Heal chosen creature by 2 health",
+
+  "item.coolcards.good_boy": "Good Boy",
+  "tooltip.coolcards.good_boy.cost": "T2 | 3 Shards",
+  "tooltip.coolcards.good_boy.stats": "⚔2 | 6♥",
+  "tooltip.coolcards.good_boy.hint": "Heal chosen creature by 2 health",
+
+  "item.coolcards.basketball_boy": "Basketball Boy",
+  "tooltip.coolcards.basketball_boy.cost": "T1 | 2 Shards",
+  "tooltip.coolcards.basketball_boy.stats": "⚔1 | 4♥",
+  "tooltip.coolcards.basketball_boy.hint": "Deal 1 damage to opposing and adjacent creatures",
+
+  "item.coolcards.white_eyes": "White Eyes",
+  "tooltip.coolcards.white_eyes.cost": "T2 | 4 Shards",
+  "tooltip.coolcards.white_eyes.stats": "⚔2 | 7♥",
+  "tooltip.coolcards.white_eyes.hint": "Damage White Eyes deals this round will be dealt to the player",
+
+  "item.coolcards.guardian": "Guardian",
+  "tooltip.coolcards.guardian.cost": "T4 | 5 Shards",
+  "tooltip.coolcards.guardian.stats": "⚔3 | 9♥",
+  "tooltip.coolcards.guardian.hint": "Damage to adjacent creatures this round are dealt to the Guardian",
+
+  "item.coolcards.fleeting_soul": "Fleeting Soul",
+  "tooltip.coolcards.fleeting_soul.cost": "T3 | 4 Shards",
+  "tooltip.coolcards.fleeting_soul.stats": "⚔3 | 3♥",
+  "tooltip.coolcards.fleeting_soul.hint": "Destroy this creature and set opposing creatures' attack to 0",
+
+  "item.coolcards.milk_flood": "Milk Flood",
+  "tooltip.coolcards.milk_flood.cost": "T2 | 2 Shards",
+  "tooltip.coolcards.milk_flood.hint": "All your creatures gain +1 attack",
+
+  "item.coolcards.the_harvest": "The Harvest",
+  "tooltip.coolcards.the_harvest.cost": "T2 | 4 Shards",
+  "tooltip.coolcards.the_harvest.hint": "Food items used this round are twice as effective",
+
+  "item.coolcards.blood_moon": "Blood Moon",
+  "tooltip.coolcards.blood_moon.cost": "T3 | 5 Shards",
+  "tooltip.coolcards.blood_moon.hint": "All your creatures have a 100% crit chance",
+
+  "item.coolcards.molten_flood": "Molten Flood",
+  "tooltip.coolcards.molten_flood.cost": "T4 | 6 Shards",
+  "tooltip.coolcards.molten_flood.hint": "Destroy everything in a chosen lane (including your slot)",
+
+  "item.coolcards.just_a_rock": "Just A Rock",
+  "tooltip.coolcards.just_a_rock.cost": "T1 | 2 Shards",
+  "tooltip.coolcards.just_a_rock.hint": "Deals 2 damage to chosen creature",
+
+  "item.coolcards.fragrance": "Fragrance",
+  "tooltip.coolcards.fragrance.cost": "T2 | 3 Shards",
+  "tooltip.coolcards.fragrance.hint": "Chosen ally creature takes all attacks this round",
+
+  "item.coolcards.lucky_flamingo": "Lucky Flamingo",
+  "tooltip.coolcards.lucky_flamingo.cost": "T2 | 2 Shards",
+  "tooltip.coolcards.lucky_flamingo.hint": "Draw a card",
+
+  "item.coolcards.minecart_ride": "Minecart Ride",
+  "tooltip.coolcards.minecart_ride.cost": "T2 | 3 Shards",
+  "tooltip.coolcards.minecart_ride.hint": "Move chosen ally creature to vacant lane",
+
+  "item.coolcards.dirty_dirt": "Dirty Dirt",
+  "tooltip.coolcards.dirty_dirt.cost": "T1 | 3 Shards",
+  "tooltip.coolcards.dirty_dirt.hint": "Dirt in the eyes! Chosen creature cannot miss this round",
+
+  "item.coolcards.cookie": "",
+  "tooltip.coolcards.cookie.cost": "",
+  "tooltip.coolcards.cookie.hint": "",
+
+  "item.coolcards.cake_slice": "",
+  "tooltip.coolcards.cake_slice.cost": "",
+  "tooltip.coolcards.cake_slice.hint": "",
+
+  "item.coolcards.slice_o_melon": "",
+  "tooltip.coolcards.slice_o_melon.cost": "",
+  "tooltip.coolcards.slice_o_melon.hint": "",
+
+  "item.coolcards.goldshroom": "",
+  "tooltip.coolcards.goldshroom.cost": "",
+  "tooltip.coolcards.goldshroom.hint": "",
+
+  "item.coolcards.milk_bucket": "",
+  "tooltip.coolcards.milk_bucket.cost": "",
+  "tooltip.coolcards.milk_bucket.hint": "",
+
+  "item.coolcards.spirit_tree": "",
+  "tooltip.coolcards.spirit_tree.cost": "",
+  "tooltip.coolcards.spirit_tree.hint": "",
+
+  "item.coolcards.emerald": "",
+  "tooltip.coolcards.emerald.cost": "",
+  "tooltip.coolcards.emerald.hint": "",
+
+  "item.coolcards.anvil": "",
+  "tooltip.coolcards.anvil.cost": "",
+  "tooltip.coolcards.anvil.hint": "",
+
+  "item.coolcards.furnace": "",
+  "tooltip.coolcards.furnace.cost": "",
+  "tooltip.coolcards.furnace.hint": "",
+
+  "item.coolcards.frostbark_tree": "",
+  "tooltip.coolcards.frostbark_tree.cost": "",
+  "tooltip.coolcards.frostbark_tree.hint": "",
+
+  "item.coolcards.aura_fragment": "",
+  "tooltip.coolcards.aura_fragment.cost": "",
+  "tooltip.coolcards.aura_fragment.hint": "",
+
+  "item.coolcards.continuum_clock": "",
+  "tooltip.coolcards.continuum_clock.cost": "",
+  "tooltip.coolcards.continuum_clock.hint": "",
+
+  "item.coolcards.compass": "",
+  "tooltip.coolcards.compass.cost": "",
+  "tooltip.coolcards.compass.hint": "",
+
+  "item.coolcards.bookshelf": "",
+  "tooltip.coolcards.bookshelf.cost": "",
+  "tooltip.coolcards.bookshelf.hint": "",
+
+  "item.coolcards.dragon_head": "",
+  "tooltip.coolcards.dragon_head.cost": "",
+  "tooltip.coolcards.dragon_head.hint": "",
+
+  "item.coolcards.flamewave": "",
+  "tooltip.coolcards.flamewave.cost": "",
+  "tooltip.coolcards.flamewave.hint": ""
+}
