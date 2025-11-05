@@ -155,5 +155,155 @@
 
   "item.coolcards.flamewave": "",
   "tooltip.coolcards.flamewave.cost": "",
-  "tooltip.coolcards.flamewave.hint": ""
+  "tooltip.coolcards.flamewave.hint": "",
+
+  "item.coolcards.skelly": "",
+  "tooltip.coolcards.skelly.cost": "",
+  "tooltip.coolcards.skelly.stats": "",
+  "tooltip.coolcards.skelly.hint": "",
+
+  "item.coolcards.wither_skelly": "",
+  "tooltip.coolcards.wither_skelly.cost": "",
+  "tooltip.coolcards.wither_skelly.stats": "",
+  "tooltip.coolcards.wither_skelly.hint": "",
+
+  "item.coolcards.flambo": "",
+  "tooltip.coolcards.flambo.cost": "",
+  "tooltip.coolcards.flambo.stats": "",
+  "tooltip.coolcards.flambo.hint": "",
+
+  "item.coolcards.alex": "",
+  "tooltip.coolcards.alex.cost": "",
+  "tooltip.coolcards.alex.stats": "",
+  "tooltip.coolcards.alex.hint": "",
+
+  "item.coolcards.bad_boy": "",
+  "tooltip.coolcards.bad_boy.cost": "",
+  "tooltip.coolcards.bad_boy.stats": "",
+  "tooltip.coolcards.bad_boy.hint": "",
+
+  "item.coolcards.farlander": "",
+  "tooltip.coolcards.farlander.cost": "",
+  "tooltip.coolcards.farlander.stats": "",
+  "tooltip.coolcards.farlander.hint": "",
+
+  "item.coolcards.axie": "",
+  "tooltip.coolcards.axie.cost": "",
+  "tooltip.coolcards.axie.stats": "",
+  "tooltip.coolcards.axie.hint": "",
+
+  "item.coolcards.derp": "",
+  "tooltip.coolcards.derp.cost": "",
+  "tooltip.coolcards.derp.stats": "",
+  "tooltip.coolcards.derp.hint": "",
+
+  "item.coolcards.spagheters": "",
+  "tooltip.coolcards.spagheters.cost": "",
+  "tooltip.coolcards.spagheters.stats": "",
+  "tooltip.coolcards.spagheters.hint": "",
+
+  "item.coolcards.notch": "",
+  "tooltip.coolcards.notch.cost": "",
+  "tooltip.coolcards.notch.stats": "",
+  "tooltip.coolcards.notch.hint": "",
+
+  "item.coolcards.megaflush": "",
+  "tooltip.coolcards.megaflush.cost": "",
+  "tooltip.coolcards.megaflush.hint": "",
+
+  "item.coolcards.poison_party": "",
+  "tooltip.coolcards.poison_party.cost": "",
+  "tooltip.coolcards.poison_party.hint": "",
+
+  "item.coolcards.storm_strike": "",
+  "tooltip.coolcards.storm_strike.cost": "",
+  "tooltip.coolcards.storm_strike.hint": "",
+
+  "item.coolcards.snake_army": "",
+  "tooltip.coolcards.snake_army.cost": "",
+  "tooltip.coolcards.snake_army.hint": "",
+
+  "item.coolcards.getaway_portal": "",
+  "tooltip.coolcards.getaway_portal.cost": "",
+  "tooltip.coolcards.getaway_portal.hint": "",
+
+  "item.coolcards.hopper": "",
+  "tooltip.coolcards.hopper.cost": "",
+  "tooltip.coolcards.hopper.hint": "",
+
+  "item.coolcards.ultimate_oink": "",
+  "tooltip.coolcards.ultimate_oink.cost": "",
+  "tooltip.coolcards.ultimate_oink.hint": "",
+
+  "item.coolcards.dark_revival": "",
+  "tooltip.coolcards.dark_revival.cost": "",
+  "tooltip.coolcards.dark_revival.hint": "",
+
+  "item.coolcards.pressie": "",
+  "tooltip.coolcards.pressie.cost": "",
+  "tooltip.coolcards.pressie.hint": "",
+
+  "item.coolcards.fried_egg": "",
+  "tooltip.coolcards.fried_egg.cost": "",
+  "tooltip.coolcards.fried_egg.hint": "",
+
+  "item.coolcards.cuppa_joe": "",
+  "tooltip.coolcards.cuppa_joe.cost": "",
+  "tooltip.coolcards.cuppa_joe.hint": "",
+
+  "item.coolcards.golden_apple": "",
+  "tooltip.coolcards.golden_apple.cost": "",
+  "tooltip.coolcards.golden_apple.hint": "",
+
+  "item.coolcards.butter": "",
+  "tooltip.coolcards.butter.cost": "",
+  "tooltip.coolcards.butter.hint": "",
+
+  "item.coolcards.chocolate": "",
+  "tooltip.coolcards.chocolate.cost": "",
+  "tooltip.coolcards.chocolate.hint": "",
+
+  "item.coolcards.netherite_ingot": "",
+  "tooltip.coolcards.netherite_ingot.cost": "",
+  "tooltip.coolcards.netherite_ingot.hint": "",
+
+  "item.coolcards.piston": "",
+  "tooltip.coolcards.piston.cost": "",
+  "tooltip.coolcards.piston.hint": "",
+
+  "item.coolcards.water_bucket": "",
+  "tooltip.coolcards.water_bucket.cost": "",
+  "tooltip.coolcards.water_bucket.hint": "",
+
+  "item.coolcards.top_hat": "",
+  "tooltip.coolcards.top_hat.cost": "",
+  "tooltip.coolcards.top_hat.hint": "",
+
+  "item.coolcards.enchanting_table": "",
+  "tooltip.coolcards.enchanting_table.cost": "",
+  "tooltip.coolcards.enchanting_table.hint": "",
+
+  "item.coolcards.chest": "",
+  "tooltip.coolcards.chest.cost": "",
+  "tooltip.coolcards.chest.hint": "",
+
+  "item.coolcards.golem_tears": "",
+  "tooltip.coolcards.golem_tears.cost": "",
+  "tooltip.coolcards.golem_tears.hint": "",
+
+  "item.coolcards.cyclops_eye": "",
+  "tooltip.coolcards.cyclops_eye.cost": "",
+  "tooltip.coolcards.cyclops_eye.hint": "",
+
+  "item.coolcards.moai_totem": "",
+  "tooltip.coolcards.moai_totem.cost": "",
+  "tooltip.coolcards.moai_totem.hint": "",
+
+  "item.coolcards.gold_gauntlet": "",
+  "tooltip.coolcards.gold_gauntlet.cost": "",
+  "tooltip.coolcards.gold_gauntlet.hint": "",
+
+  "item.coolcards.bone_fish": "",
+  "tooltip.coolcards.bone_fish.cost": "",
+  "tooltip.coolcards.bone_fish.hint": ""
 }
