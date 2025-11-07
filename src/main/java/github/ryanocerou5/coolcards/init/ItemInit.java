@@ -129,7 +129,7 @@ public class ItemInit {
     public static final Item CARD_CLUCKLES = registerItem("cluckles", new InfoItem(new FabricItemSettings(), "cluckles", CardClass.CREATURE));
     public static final Item CARD_BLOBBY = registerItem("blobby", new InfoItem(new FabricItemSettings(), "blobby", CardClass.CREATURE));
     public static final Item CARD_BLUEBERRY_IMP = registerItem("blueberry_imp", new InfoItem(new FabricItemSettings(), "blueberry_imp", CardClass.CREATURE));
-    public static final Item CARD_TODD = registerItem("todd", new InfoItem(new FabricItemSettings(), "todd", CardClass.CREATURE);
+    public static final Item CARD_TODD = registerItem("todd", new InfoItem(new FabricItemSettings(), "todd", CardClass.CREATURE));
     public static final Item CARD_STANLEY = registerItem("stanley", new InfoItem(new FabricItemSettings(), "stanley", CardClass.CREATURE));
     public static final Item CARD_FROSTFLAME = registerItem("frostflame", new InfoItem(new FabricItemSettings(), "frostflame", CardClass.CREATURE));
     public static final Item CARD_HARMONIUS_LU = registerItem("harmonius_lu", new InfoItem(new FabricItemSettings(), "harmonius_lu", CardClass.CREATURE));
@@ -146,7 +146,7 @@ public class ItemInit {
     public static final Item CARD_BANANA = registerItem("banana", new InfoItem(new FabricItemSettings(), "banana", CardClass.FOOD));
     public static final Item CARD_BLAZE_CAKE = registerItem("blaze_cake", new InfoItem(new FabricItemSettings(), "blaze_cake", CardClass.FOOD));
     public static final Item CARD_WHITE_PUMPKIN = registerItem("white_pumpkin", new InfoItem(new FabricItemSettings(), "white_pumpkin", CardClass.FOOD));
-    public static final Item CARD_CRUMBS = registerItem("crumbs", new InfoItem(new FabricItemSettings(), "crumbs", CardClass.FOOD);
+    public static final Item CARD_CRUMBS = registerItem("crumbs", new InfoItem(new FabricItemSettings(), "crumbs", CardClass.FOOD));
     public static final Item CARD_JUST_THE_BOWL = registerItem("just_the_bowl", new InfoItem(new FabricItemSettings(), "just_the_bowl", CardClass.FOOD));
     public static final Item CARD_CLOUD_GOGGLES = registerItem("cloud_goggles", new InfoItem(new FabricItemSettings(), "cloud_goggles", CardClass.ITEM));
     public static final Item CARD_PEAK_OF_ETNA = registerItem("peak_of_etna", new InfoItem(new FabricItemSettings(), "peak_of_etna", CardClass.ITEM));
