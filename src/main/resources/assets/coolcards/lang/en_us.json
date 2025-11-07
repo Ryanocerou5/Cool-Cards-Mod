@@ -455,5 +455,155 @@
 
   "item.coolcards.nether_furnace": "",
   "tooltip.coolcards.nether_furnace.cost": "",
-  "tooltip.coolcards.nether_furnace.hint": ""
+  "tooltip.coolcards.nether_furnace.hint": "",
+
+  "item.coolcards.bwenson": "",
+  "tooltip.coolcards.bwenson.cost": "",
+  "tooltip.coolcards.bwenson.stats": "",
+  "tooltip.coolcards.bwenson.hint": "",
+
+  "item.coolcards.moobloom": "",
+  "tooltip.coolcards.moobloom.cost": "",
+  "tooltip.coolcards.moobloom.stats": "",
+  "tooltip.coolcards.moobloom.hint": "",
+
+  "item.coolcards.cluckles": "",
+  "tooltip.coolcards.cluckles.cost": "",
+  "tooltip.coolcards.cluckles.stats": "",
+  "tooltip.coolcards.cluckles.hint": "",
+
+  "item.coolcards.blobby": "",
+  "tooltip.coolcards.blobby.cost": "",
+  "tooltip.coolcards.blobby.stats": "",
+  "tooltip.coolcards.blobby.hint": "",
+
+  "item.coolcards.blueberry_imp": "",
+  "tooltip.coolcards.blueberry_imp.cost": "",
+  "tooltip.coolcards.blueberry_imp.stats": "",
+  "tooltip.coolcards.blueberry_imp.hint": "",
+
+  "item.coolcards.todd": "",
+  "tooltip.coolcards.todd.cost": "",
+  "tooltip.coolcards.todd.stats": "",
+  "tooltip.coolcards.todd.hint": "",
+
+  "item.coolcards.stanley": "",
+  "tooltip.coolcards.stanley.cost": "",
+  "tooltip.coolcards.stanley.stats": "",
+  "tooltip.coolcards.stanley.hint": "",
+
+  "item.coolcards.frostflame": "",
+  "tooltip.coolcards.frostflame.cost": "",
+  "tooltip.coolcards.frostflame.stats": "",
+  "tooltip.coolcards.frostflame.hint": "",
+
+  "item.coolcards.harmonius_lu": "",
+  "tooltip.coolcards.harmonius_lu.cost": "",
+  "tooltip.coolcards.harmonius_lu.stats": "",
+  "tooltip.coolcards.harmonius_lu.hint": "",
+
+  "item.coolcards.sun_knight": "",
+  "tooltip.coolcards.sun_knight.cost": "",
+  "tooltip.coolcards.sun_knight.stats": "",
+  "tooltip.coolcards.sun_knight.hint": "",
+
+  "item.coolcards.extendo_snatcher": "",
+  "tooltip.coolcards.extendo_snatcher.cost": "",
+  "tooltip.coolcards.extendo_snatcher.hint": "",
+
+  "item.coolcards.aether_portal": "",
+  "tooltip.coolcards.aether_portal.cost": "",
+  "tooltip.coolcards.aether_portal.hint": "",
+
+  "item.coolcards.squid_gaze": "",
+  "tooltip.coolcards.squid_gaze.cost": "",
+  "tooltip.coolcards.squid_gaze.hint": "",
+
+  "item.coolcards.bownling_ball": "",
+  "tooltip.coolcards.bownling_ball.cost": "",
+  "tooltip.coolcards.bownling_ball.hint": "",
+
+  "item.coolcards.sinking_feeling": "",
+  "tooltip.coolcards.sinking_feeling.cost": "",
+  "tooltip.coolcards.sinking_feeling.hint": "",
+
+  "item.coolcards.special_delivery": "",
+  "tooltip.coolcards.special_delivery.cost": "",
+  "tooltip.coolcards.special_delivery.hint": "",
+
+  "item.coolcards.thieving_staff": "",
+  "tooltip.coolcards.thieving_staff.cost": "",
+  "tooltip.coolcards.thieving_staff.hint": "",
+
+  "item.coolcards.overseer_eye": "",
+  "tooltip.coolcards.overseer_eye.cost": "",
+  "tooltip.coolcards.overseer_eye.hint": "",
+
+  "item.coolcards.wand_of_wack": "",
+  "tooltip.coolcards.wand_of_wack.cost": "",
+  "tooltip.coolcards.wand_of_wack.hint": "",
+
+  "item.coolcards.banana": "",
+  "tooltip.coolcards.banana.cost": "",
+  "tooltip.coolcards.banana.hint": "",
+
+  "item.coolcards.blaze_cake": "",
+  "tooltip.coolcards.blaze_cake.cost": "",
+  "tooltip.coolcards.blaze_cake.hint": "",
+
+  "item.coolcards.white_pumpkin": "",
+  "tooltip.coolcards.white_pumpkin.cost": "",
+  "tooltip.coolcards.white_pumpkin.hint": "",
+
+  "item.coolcards.crumbs": "",
+  "tooltip.coolcards.crumbs.cost": "",
+  "tooltip.coolcards.crumbs.hint": "",
+
+  "item.coolcards.just_the_bowl": "",
+  "tooltip.coolcards.just_the_bowl.cost": "",
+  "tooltip.coolcards.just_the_bowl.hint": "",
+
+  "item.coolcards.cloud_goggles": "",
+  "tooltip.coolcards.cloud_goggles.cost": "",
+  "tooltip.coolcards.cloud_goggles.hint": "",
+
+  "item.coolcards.peak_of_etna": "",
+  "tooltip.coolcards.peak_of_etna.cost": "",
+  "tooltip.coolcards.peak_of_etna.hint": "",
+
+  "item.coolcards.golden_globe": "",
+  "tooltip.coolcards.golden_globe.cost": "",
+  "tooltip.coolcards.golden_globe.hint": "",
+
+  "item.coolcards.hypno_silo": "",
+  "tooltip.coolcards.hypno_silo.cost": "",
+  "tooltip.coolcards.hypno_silo.hint": "",
+
+  "item.coolcards.fibifier": "",
+  "tooltip.coolcards.fibifier.cost": "",
+  "tooltip.coolcards.fibifier.hint": "",
+
+  "item.coolcards.the_market": "",
+  "tooltip.coolcards.the_market.cost": "",
+  "tooltip.coolcards.the_market.hint": "",
+
+  "item.coolcards.almighty_stick": "",
+  "tooltip.coolcards.almighty_stick.cost": "",
+  "tooltip.coolcards.almighty_stick.hint": "",
+
+  "item.coolcards.fresh_flesh": "",
+  "tooltip.coolcards.fresh_flesh.cost": "",
+  "tooltip.coolcards.fresh_flesh.hint": "",
+
+  "item.coolcards.stinky_boot": "",
+  "tooltip.coolcards.stinky_boot.cost": "",
+  "tooltip.coolcards.stinky_boot.hint": "",
+
+  "item.coolcards.a_pretty_big_hole": "",
+  "tooltip.coolcards.a_pretty_big_hole.cost": "",
+  "tooltip.coolcards.a_pretty_big_hole.hint": "",
+
+  "item.coolcards.sentient_booger": "",
+  "tooltip.coolcards.sentient_booger.cost": "",
+  "tooltip.coolcards.sentient_booger.hint": ""
 }
