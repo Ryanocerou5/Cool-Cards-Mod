@@ -159,4 +159,7 @@ public class ItemInit {
     public static final Item CARD_STINKY_BOOT = registerItem("stinky_boot", new InfoItem(new FabricItemSettings(), "stinky_boot", CardClass.ITEM));
     public static final Item CARD_A_PRETTY_BIG_HOLE = registerItem("a_pretty_big_hole", new InfoItem(new FabricItemSettings(), "a_pretty_big_hole", CardClass.ITEM));
     public static final Item CARD_SENTIENT_BOOGER = registerItem("sentient_booger", new InfoItem(new FabricItemSettings(), "sentient_booger", CardClass.ITEM));
+    public static final Item CARD_THE_BROWN_CARD = registerItem("the_brown_card", new InfoItem(new FabricItemSettings(), "the_brown_card", CardClass.EVENT));
+    public static final Item COOL_SHARD = registerItem("cool_shard", new Item(new FabricItemSettings()));
+    public static final Item TROPHY = registerItem("trophy", new Item(new FabricItemSettings()));
 }

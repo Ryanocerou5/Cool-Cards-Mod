@@ -97,6 +97,7 @@ public class ModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ItemInit.CARD_CYCLOPS_EYE, Models.GENERATED);
         itemModelGenerator.register(ItemInit.CARD_MOAI_TOTEM, Models.GENERATED);
         itemModelGenerator.register(ItemInit.CARD_GOLD_GAUNTLET, Models.GENERATED);
+        itemModelGenerator.register(ItemInit.CARD_BONE_FISH, Models.GENERATED);
         itemModelGenerator.register(ItemInit.CARD_MAZMOUS, Models.GENERATED);
         itemModelGenerator.register(ItemInit.CARD_TUSKED_BRUTE, Models.GENERATED);
         itemModelGenerator.register(ItemInit.CARD_IRON_GOLEM, Models.GENERATED);
